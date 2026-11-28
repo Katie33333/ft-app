@@ -24,7 +24,7 @@ ft-app
 
 2. Install the required dependencies:
    ```
-   pip install -r requirements.tx
+   pip install -r requirements.txt
    ```
 
 3. Ensure that the CSV file containing fitness data is located at `/Users/Katie/Dropbox/Fitness/Weight.csv`.
