@@ -24,7 +24,7 @@ ft-app
 
 2. Install the required dependencies:
    ```
-   pip install -r requirements.txt
+   pip install -r requirements.tx
    ```
 
 3. Ensure that the CSV file containing fitness data is located at `/Users/Katie/Dropbox/Fitness/Weight.csv`.
@@ -34,6 +34,12 @@ ft-app
 To run the Streamlit application, execute the following command:
 ```
 streamlit run src/app.py
+
+ 
 ```
+`/Users/Katie/Documents/repo/ft-app/.venv/bin/python -m streamlit run src/app.py`
+## MCP Servers Available in this repo
+- github
+- time
 
 ## Metrics
